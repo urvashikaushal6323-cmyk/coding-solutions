@@ -38,9 +38,9 @@ Output: "9534330"
 ## Solution
 
 **Language:** Java  
-**Runtime:** 6 ms (beats 97.34%)  
-**Memory:** 44.6 MB (beats 46.78%)  
-**Submitted:** 2026-12-10T15:46:48.729Z  
+**Runtime:** 7 ms (beats 70.86%)  
+**Memory:** 44.4 MB (beats 75.46%)  
+**Submitted:** 2026-12-10T16:00:28.973Z  
 
 ```java
 import java.util.Arrays;
